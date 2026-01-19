@@ -5,21 +5,15 @@ import android.util.Log;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
-import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
-import ro.pub.cs.systems.eim.autocomplete.Constants;
 import ro.pub.cs.systems.eim.autocomplete.network.ClientThread;
 import ro.pub.cs.systems.eim.autocomplete.network.ServerThread;
 
-public class MainActivity extends AppCompatActivity {
+public class PracticalTest02v4MainActivity extends AppCompatActivity {
     private EditText serverPortEditText = null;
     private EditText clientAddressEditText = null;
     private EditText clientPortEditText = null;
@@ -81,7 +75,7 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
+        setContentView(R.layout.activity_practical_test02v4_main);
 
         serverPortEditText = (EditText)findViewById(R.id.server_port_edit_text);
         Button connectButton = (Button) findViewById(R.id.connect_button);
