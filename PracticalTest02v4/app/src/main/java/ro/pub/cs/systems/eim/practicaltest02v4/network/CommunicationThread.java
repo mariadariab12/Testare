@@ -1,31 +1,17 @@
-package ro.pub.cs.systems.eim.autocomplete.network;
+package ro.pub.cs.systems.eim.practicaltest02v4.network;
 
 import android.util.Log;
 
 import org.json.JSONArray;
 import org.json.JSONException;
-import org.json.JSONObject;
 
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.PrintWriter;
 import java.net.Socket;
-import java.util.HashMap;
 
-import ro.pub.cs.systems.eim.autocomplete.Constants;
-import ro.pub.cs.systems.eim.autocomplete.Utilities;
-
-import android.util.Log;
-
-import org.json.JSONArray;
-import org.json.JSONException;
-import org.json.JSONObject;
-
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.PrintWriter;
-import java.net.Socket;
-import java.util.HashMap;
+import ro.pub.cs.systems.eim.practicaltest02v4.Constants;
+import ro.pub.cs.systems.eim.practicaltest02v4.Utilities;
 
 import cz.msebera.android.httpclient.HttpEntity;
 import cz.msebera.android.httpclient.HttpResponse;

@@ -1,4 +1,4 @@
-package ro.pub.cs.systems.eim.autocomplete.network;
+package ro.pub.cs.systems.eim.practicaltest02v4.network;
 
 import android.util.Log;
 import android.widget.TextView;
@@ -9,8 +9,8 @@ import java.io.PrintWriter;
 import java.net.Socket;
 import android.widget.Toast;
 
-import ro.pub.cs.systems.eim.autocomplete.Constants;
-import ro.pub.cs.systems.eim.autocomplete.Utilities;
+import ro.pub.cs.systems.eim.practicaltest02v4.Constants;
+import ro.pub.cs.systems.eim.practicaltest02v4.Utilities;
 
 
 public class ClientThread extends Thread{

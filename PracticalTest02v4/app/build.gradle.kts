@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "ro.pub.cs.systems.eim.autocomplete"
+    namespace = "ro.pub.cs.systems.eim.practicaltest02v4"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "ro.pub.cs.systems.eim.autocomplete"
+        applicationId = "ro.pub.cs.systems.eim.practicaltest02v4"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

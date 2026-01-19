@@ -1,14 +1,12 @@
-package ro.pub.cs.systems.eim.autocomplete.network;
+package ro.pub.cs.systems.eim.practicaltest02v4.network;
 
 import android.util.Log;
 
 import java.io.IOException;
 import java.net.ServerSocket;
 import java.net.Socket;
-import java.util.HashMap;
 
-import ro.pub.cs.systems.eim.autocomplete.Constants;
-import ro.pub.cs.systems.eim.autocomplete.Utilities;
+import ro.pub.cs.systems.eim.practicaltest02v4.Constants;
 
 public class ServerThread extends Thread{
     private ServerSocket serverSocket = null;

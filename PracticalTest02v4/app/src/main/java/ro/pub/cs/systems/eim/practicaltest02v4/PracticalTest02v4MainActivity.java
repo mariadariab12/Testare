@@ -1,4 +1,4 @@
-package ro.pub.cs.systems.eim.autocomplete;
+package ro.pub.cs.systems.eim.practicaltest02v4;
 
 import android.os.Bundle;
 import android.util.Log;
@@ -10,8 +10,8 @@ import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatActivity;
 
-import ro.pub.cs.systems.eim.autocomplete.network.ClientThread;
-import ro.pub.cs.systems.eim.autocomplete.network.ServerThread;
+import ro.pub.cs.systems.eim.practicaltest02v4.network.ClientThread;
+import ro.pub.cs.systems.eim.practicaltest02v4.network.ServerThread;
 
 public class PracticalTest02v4MainActivity extends AppCompatActivity {
     private EditText serverPortEditText = null;

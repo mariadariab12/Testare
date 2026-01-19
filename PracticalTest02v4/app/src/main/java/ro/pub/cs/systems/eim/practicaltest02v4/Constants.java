@@ -1,4 +1,4 @@
-package ro.pub.cs.systems.eim.autocomplete;
+package ro.pub.cs.systems.eim.practicaltest02v4;
 
 public class Constants {
 

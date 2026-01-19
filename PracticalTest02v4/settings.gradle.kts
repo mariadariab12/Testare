@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Autocomplete"
+rootProject.name = "PracticalTest02v4"
 include(":app")
  
